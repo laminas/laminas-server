@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "53d5ef22850ff756d3092241b1d7e39b",
+    "content-hash": "8fccafab1b3dda91e2b7283334d6cdef",
     "packages": [
         {
             "name": "laminas/laminas-code",
@@ -1031,23 +1031,23 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.22.20",
+            "version": "0.23.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "3e662924df29768ca624f9aac1cb3128bd643cf8"
+                "reference": "ce27ba0f9a15b2b73cc240ca9fa4447dbef7072e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/3e662924df29768ca624f9aac1cb3128bd643cf8",
-                "reference": "3e662924df29768ca624f9aac1cb3128bd643cf8",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/ce27ba0f9a15b2b73cc240ca9fa4447dbef7072e",
+                "reference": "ce27ba0f9a15b2b73cc240ca9fa4447dbef7072e",
                 "shasum": ""
             },
             "require": {
                 "boundwize/jsonrecast": "^1.0",
                 "composer-runtime-api": "^2.0",
-                "fidry/cpu-core-counter": "^1.4",
-                "nikic/php-parser": "^5.9",
+                "fidry/cpu-core-counter": "^1.5",
+                "nikic/php-parser": "^5.10",
                 "php": "^8.2"
             },
             "require-dev": {
@@ -1078,7 +1078,7 @@
                     "role": "Developer"
                 }
             ],
-            "description": "Configurable PHP architecture guards — define your layers and rules, then keep them enforced",
+            "description": "Ultra-fast configurable PHP architecture guards — define your layers and rules, then keep them enforced",
             "homepage": "https://github.com/boundwize/structarmed",
             "keywords": [
                 "Enforcement",
@@ -1086,18 +1086,25 @@
                 "architecture",
                 "ddd",
                 "dev",
+                "fast",
+                "fixer",
+                "high-performance",
                 "layer",
                 "mvc",
+                "patcher",
+                "performance",
+                "performant",
                 "psr1",
                 "psr12",
                 "psr15",
                 "psr4",
+                "speed",
                 "static analysis",
                 "yagni"
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.22.20"
+                "source": "https://github.com/boundwize/structarmed/tree/0.23.5"
             },
             "funding": [
                 {
@@ -1105,8 +1112,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-30T01:31:51+00:00",
-            "published-time": "2026-11-30T01:32:19+00:00"
+            "time": "2026-12-12T18:01:59+00:00",
+            "published-time": "2026-12-12T18:02:20+00:00"
         },
         {
             "name": "carthage-software/mago",
@@ -1732,16 +1739,16 @@
         },
         {
             "name": "fidry/cpu-core-counter",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/theofidry/cpu-core-counter.git",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032",
+                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc",
                 "shasum": ""
             },
             "require": {
@@ -1782,7 +1789,7 @@
             ],
             "support": {
                 "issues": "https://github.com/theofidry/cpu-core-counter/issues",
-                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1"
+                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0"
             },
             "funding": [
                 {
@@ -1790,8 +1797,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-29T22:11:39+00:00",
-            "published-time": "2026-09-29T22:12:43+00:00"
+            "time": "2026-12-02T09:50:32+00:00",
+            "published-time": "2026-12-02T09:53:45+00:00"
         },
         {
             "name": "horde/yaml",
